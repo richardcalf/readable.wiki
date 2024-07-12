@@ -11,7 +11,7 @@ If a user wants to change the log level for one of the Loggers please follow the
 
 3. modify the file [logger_config_server.xml] using vi
 
-4. navigate to the <Loggers> section of the xml tags
+4. navigate to the **Loggers** section of the xml tags
 
 5. navigate to the desired Logger and modify the 'level' element of the Logger tag to be the desired log level, "Error" or "Info" for example
 
